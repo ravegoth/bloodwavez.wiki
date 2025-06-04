@@ -1,11 +1,8 @@
-# Bloodwavez - joc pixel-art 2D top-down
-Creat de: Eftimie Traian, Seniuc Andrei, Dițoiu Ștefan, Matei Antonie
+# Bloodwavez - 2D top down pixel art game
+Created by: Eftimie Traian, Seniuc Andrei, Dițoiu Ștefan, Matei Antonie
 
-Proiect pentru Metode de Dezvoltare Software
+Proiect for MDS at FMI UniBuc, Year 2024-2025, Gr. 242
 
-Grupa 242, FMI UniBuc
-
-In continuare pe aceasta pagina vom prezenta procesul de dezvoltare al jocului.
 # User Stories
 
 ### Core gameplay
@@ -38,20 +35,18 @@ In continuare pe aceasta pagina vom prezenta procesul de dezvoltare al jocului.
 * As a player, I want the game to feature background music that matches the theme and atmosphere of the world.
 * As a player, I want the game to have fitting sound effects that reflect the environment, player and interactions.
 
-# Diagrame UML/Workflow
+# UML/Workflow diagrams
 
-# Source Control cu git
-Tot proiectul se află pe acest github, commit-urile și branch-urile se pot vedea pe [pagina principală](https://github.com/ravegoth/bloodwavez).
+# Source Control with Git
+The entire project can be found on this git, including every commit and branch. [Main page](https://github.com/ravegoth/bloodwavez).
 
-# Teste automate
+# Automated testing
 
-# Raportare bug si rezolvare cu pull request
+# Bug reporting and fixing with pull request
 
-# Comentarii cod, code standards
-
+# Code Standards
 
 # Design patterns
 
-
-# Prompt engineering (la ce am folosit AI?)
+# Prompt engineering (What we used AI on?)
 
