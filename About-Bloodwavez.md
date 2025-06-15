@@ -37,6 +37,15 @@ Project for MDS at FMI UniBuc, Year 2024-2025
 
 # UML/Workflow diagrams
 
+### UML Diagram:
+
+![UML Diagram](https://github.com/user-attachments/assets/fdfe7a8a-5e9a-4e64-a437-1abe82b91db1)
+
+![Workflow Diagram](https://github.com/user-attachments/assets/ea803720-7aca-4aaa-bc70-81cf01f653ed)
+
+Note: Singleton Managers are accessed using `getInstance()`.
+
+
 # Source Control with Git
 The entire project can be found on this git, including every commit and branch. [Main page](https://github.com/ravegoth/bloodwavez).
 
