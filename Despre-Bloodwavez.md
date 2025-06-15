@@ -1,7 +1,7 @@
 # Bloodwavez - 2D top down pixel art game
 Created by: Eftimie Traian, Seniuc Andrei, Dițoiu Ștefan, Matei Antonie
 
-Proiect for MDS at FMI UniBuc, Year 2024-2025, Gr. 242
+Project for MDS at FMI UniBuc, Year 2024-2025
 
 # User Stories
 
