@@ -54,6 +54,8 @@ We also have an automation script: `ai-test.bat`. It compiles the `test.cpp`, ru
 
 # Bug reporting and fixing with pull request
 
+[Issue](https://github.com/ravegoth/bloodwavez/issues/3)
+
 # Code Standards
 
 To ensure our code is readable, maintainable and consistent, we have applied a bunch of coding standards and a clear and easy to understand way of making comments in code.
