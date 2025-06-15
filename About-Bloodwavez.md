@@ -10,22 +10,22 @@ Project for MDS at FMI UniBuc, Year 2024-2025
 * As a player, I want to move my character horizontally to the right so that I can progress through the levels.
 * As a player, I want to fight enemies in each level so that I can gain XP and gold.
 * As a player, I want to fight a boss at the end of each level so that I can progress to the next level.
-* As a player, I want to receive equipable items from defeated bosses so that I can improve my character’s stats or abilities.
+* As a player, I want to receive equippable items from defeated bosses so that I can improve my character’s stats or abilities.
 * As a player, I want to have an inventory where I can manage my collected items.
-
-### Progression & Death
-
-* As a player, I want my character to restart from the beginning upon death so that I must improve my skills to progress.
-* As a player, I want to gain some form of meta-progression after reaching milestones (like defeating certain bosses or reaching specific levels) so that each subsequent run becomes slightly easier.
-* As a player, I want to be able to unlock new abilities, power-ups, or items as part of meta-progression so that I feel a sense of long-term progress.
 
 ### Combat & Upgrades
 
 * As a player, I want to have different weapons or abilities to use so that combat feels dynamic.
 * As a player, I want enemies to have different attack patterns so that each encounter feels unique.
 * As a player, I want bosses to have distinct mechanics so that they present a challenge beyond regular enemies.
-* As a player, I want to be able to spend XP and/or gold on upgrades (if applicable) so that I can improve my character over time.
-* As a player, I want the enemies to have a natural behavior and realistic attacks.
+* As a player, I want to be able to spend XP and/or gold on upgrades so that I can improve my character over time.
+* As a player, I want the enemies to have a natural behavior and realistic attacks (AI).
+
+### Progression & Death
+
+* As a player, I want my character to restart from the beginning upon death so that I must improve my skills to progress.
+* As a player, I want to gain some form of meta-progression after reaching milestones (like defeating certain bosses or reaching specific levels) so that each subsequent run becomes slightly easier.
+* As a player, I want to be able to unlock new abilities, power-ups, or items as part of meta-progression so that I feel a sense of long-term progress.
 
 ### World & Aesthetics
 
