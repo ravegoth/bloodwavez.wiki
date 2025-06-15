@@ -58,17 +58,17 @@ We also have an automation script: `ai-test.bat`. It compiles the `test.cpp`, ru
 
 To ensure our code is readable, maintainable and consistent, we have applied a bunch of coding standards and a clear and easy to understand way of making comments in code.
 
-## Naming Conventions
+### Naming Conventions
 * **Classes and Structs** are in `PascalCase` (`TextureManager`, `EnemyGoblin` etc.)
 * **Functions and Methods** are in `camelCase` (`drawPlayerAt`, `spawnCoinAt` etc.)
 * **Variables** are in `camelCase` (`playerHealth`, `nearbyItemIndex` etc.)
 * **Constants** are in `UPPER_SNAKE_CASE` (`FPS_LIMIT`, `INVENTORY_WIDTH` etc.)
 
-## Code formatting
+### Code formatting
 * **Braces** - the opening brace `{` is placed on the same line, while the closing brace `}` is on a new line.
 * **Indentation** - a constant indentation of 4 spaces is used for all code blocks to clearly define their scope.
 
-## Comments
+### Comments
 
 * **Header comments** - quick overview of what's below them
 ```
@@ -95,19 +95,19 @@ playerVx *= 0.95f; // reduce viteza pe axa x
 
 # Design patterns
 
-## Singleton Pattern
+### Singleton Pattern
 
 Implemented in `TextureManager` and `SoundManager` classes, they both have a single instance and each have a single, global point of access.
 
 They have private constructors to prevent direct instantiation, and a `getInstance()` as the only way to access the classes.
 
-## Strategy Pattern
+### Strategy Pattern
 
 The `Enemy` class serves as the abstract base for a family of enemy types. `EnemyGoblin` and `EnemyBaphomet` are concrete implementations (strategies).
 
 The base class has virtual methods, like `update()` and `draw()`, and each derived class has its own specific implementation for those methods. Meanwhile the game loop (primarily in the `drawEnemies` function) interacts with all enemies through a pointer/reference to the base `Enemy` class, without needing to know their specific type.
 
-## Model-View-Controller (MVC) Pattern
+### Model-View-Controller (MVC) Pattern
 
 The Inventory system is separated as following:
 
@@ -117,7 +117,7 @@ The Inventory system is separated as following:
 
 * **Controller**: The logic that handles user input is split between the main game loop and `InventoryWindow::update()`. It detects key presses/mouse movements and clicks and then calls methods on the Model (e.g. `playerInventory.dropWeapon(1)`) or updates the View's state (inventoryWindow.isVisible = true).
 
-## Facade Pattern
+### Facade Pattern
 
 The `EnemyBrain` class encapsulates a `Network` instance, hiding all the complexity of the neural network and provides a single method: `result(health, enemyX, ..., angleToPlayer)`.
 
